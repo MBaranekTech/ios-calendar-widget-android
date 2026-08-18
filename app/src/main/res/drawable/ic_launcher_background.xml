@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Deep indigo → violet gradient, the backdrop the glass sits on. -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="0"
+                android:endX="108"
+                android:endY="108">
+                <item android:offset="0" android:color="#FF16276B" />
+                <item android:offset="0.55" android:color="#FF3D3F9E" />
+                <item android:offset="1" android:color="#FF7C4DDB" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Soft liquid highlights drifting through the backdrop. -->
+    <path
+        android:fillColor="#14FFFFFF"
+        android:pathData="M86,22 m-30,0 a30,30 0 1,1 60,0 a30,30 0 1,1 -60,0" />
+    <path
+        android:fillColor="#1AFFFFFF"
+        android:pathData="M-10,86 C22,62 62,112 120,80 L120,120 L-10,120 z" />
+</vector>

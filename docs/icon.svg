@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="216" height="216">
+  <!-- README preview of the launcher icon: the adaptive icon's center 72x72,
+       rounded like a launcher renders it. Kept in sync by hand with
+       app/src/main/res/drawable/ic_launcher_{background,foreground}.xml -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16276B"/>
+      <stop offset="0.55" stop-color="#3D3F9E"/>
+      <stop offset="1" stop-color="#7C4DDB"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="30" y1="34" x2="78" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="band" x1="30" y1="34" x2="78" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FF6A5E" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#E5372B" stop-opacity="0.9"/>
+    </linearGradient>
+    <clipPath id="squircle">
+      <rect x="18" y="18" width="72" height="72" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#squircle)">
+    <rect x="0" y="0" width="108" height="108" fill="url(#bg)"/>
+    <circle cx="86" cy="22" r="30" fill="#FFFFFF" opacity="0.078"/>
+    <path d="M-10,86 C22,62 62,112 120,80 L120,120 L-10,120 z" fill="#FFFFFF" opacity="0.1"/>
+    <path d="M40,34 h28 a10,10 0 0 1 10,10 v24 a10,10 0 0 1 -10,10 h-28 a10,10 0 0 1 -10,-10 v-24 a10,10 0 0 1 10,-10 z"
+          fill="url(#glass)" stroke="#FFFFFF" stroke-opacity="0.5" stroke-width="1"/>
+    <path d="M40,34 h28 a10,10 0 0 1 10,10 v4 h-48 v-4 a10,10 0 0 1 10,-10 z" fill="url(#band)"/>
+    <path d="M43,29 h3 a1.5,1.5 0 0 1 1.5,1.5 v5 a1.5,1.5 0 0 1 -1.5,1.5 h-3 a1.5,1.5 0 0 1 -1.5,-1.5 v-5 a1.5,1.5 0 0 1 1.5,-1.5 z" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M62,29 h3 a1.5,1.5 0 0 1 1.5,1.5 v5 a1.5,1.5 0 0 1 -1.5,1.5 h-3 a1.5,1.5 0 0 1 -1.5,-1.5 v-5 a1.5,1.5 0 0 1 1.5,-1.5 z" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M38,55 h24 a1.75,1.75 0 0 1 0,3.5 h-24 a1.75,1.75 0 0 1 0,-3.5 z" fill="#FFFFFF" opacity="0.8"/>
+    <path d="M38,63 h16 a1.75,1.75 0 0 1 0,3.5 h-16 a1.75,1.75 0 0 1 0,-3.5 z" fill="#FFFFFF" opacity="0.5"/>
+    <circle cx="68" cy="56.75" r="2.2" fill="#FF5A4E" opacity="0.9"/>
+    <path d="M58,34 L70,34 L46,78 L36,78 z" fill="#FFFFFF" opacity="0.15"/>
+  </g>
+</svg>

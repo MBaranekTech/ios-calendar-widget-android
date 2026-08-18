@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calendar Widget</string>
+    <string name="widget_description">Today\'s date and events, iOS style</string>
+    <string name="no_events">No Events Today</string>
+    <string name="all_day">All day</string>
+    <string name="grant_access">Tap to allow calendar access</string>
+    <string name="settings_title">Widget settings</string>
+    <string name="permission_granted">Calendar access granted.</string>
+    <string name="permission_needed">The widget needs permission to read your calendars.</string>
+    <string name="allow_access">Allow calendar access</string>
+    <string name="theme_label">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_glass_dark">Dark glass</string>
+    <string name="theme_glass_light">Light glass</string>
+    <string name="glass_hint">Glass themes are translucent — your wallpaper shows through the card.</string>
+    <string name="save">Save</string>
+    <string name="launcher_hint">Add the widget: long-press your home screen → Widgets → Calendar Widget. To change a widget\'s theme later, long-press the widget and choose Reconfigure.</string>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Overrides Glance's empty extension-point style for its LazyColumn ListView
+      (glance-appwidget/res/layout/glance_list.xml). Android flashes a fading
+      scrollbar whenever the launcher redraws the widget (returning to the home
+      screen, refreshes); hiding the indicator keeps the card iOS-clean. Touch
+      scrolling is unaffected.
+    -->
+    <style name="Glance.AppWidget.List" parent="">
+        <item name="android:scrollbars">none</item>
+    </style>
+</resources>
